@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>To‑Do seznam</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="container header-inner">
+      <a class="logo" href="#">LOGO</a>
+      <nav class="nav" aria-label="Hlavní navigace">
+        <ul>
+             <li><a href="hlavni.html">Domů</a></li>
+          <li><a href="layout3.html">Články</a></li>
+          <li><a href="layout2.html">Kontakt</a></li>
+          <li><a href="layout4.html" aria-current="page">Kalendar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container todo-page">
+    <section class="todo-card" aria-label="Seznam úkolů">
+      <ul class="todo-ul" role="list">
+        <li class="todo-item overdue">
+          <span class="todo-dot dot-red" aria-hidden="true"></span>
+          <div class="todo-text">
+            <div class="todo-title">Pay Rent</div>
+            <div class="todo-meta">Overdue! April 1</div>
+          </div>
+          <input class="todo-check" type="checkbox" aria-label="Označit Pay Rent jako hotové">
+        </li>
+
+        <li class="todo-item">
+          <span class="todo-dot dot-orange" aria-hidden="true"></span>
+          <div class="todo-text">
+            <div class="todo-title">Pay taxes</div>
+            <div class="todo-meta">April 14 — That’s today!</div>
+          </div>
+          <input class="todo-check" type="checkbox" aria-label="Označit Pay taxes jako hotové">
+        </li>
+
+        <li class="todo-item">
+          <span class="todo-dot dot-orange" aria-hidden="true"></span>
+          <div class="todo-text">
+            <div class="todo-title">Do floats homework</div>
+            <div class="todo-meta">Monday, April 21</div>
+          </div>
+          <input class="todo-check" type="checkbox" aria-label="Označit Do floats homework jako hotové">
+        </li>
+
+        <li class="todo-item">
+          <span class="todo-dot dot-green" aria-hidden="true"></span>
+          <div class="todo-text">
+            <div class="todo-title">Get groceries</div>
+            <div class="todo-meta">Friday, April 18</div>
+          </div>
+          <input class="todo-check" type="checkbox" aria-label="Označit Get groceries jako hotové">
+        </li>
+
+        <li class="todo-item">
+          <span class="todo-dot dot-green" aria-hidden="true"></span>
+          <div class="todo-text">
+            <div class="todo-title">Get a haircut</div>
+            <div class="todo-meta">Friday, April 18</div>
+          </div>
+          <input class="todo-check" type="checkbox" aria-label="Označit Get a haircut jako hotové">
+        </li>
+
+        <li class="todo-item">
+          <span class="todo-dot dot-green" aria-hidden="true"></span>
+          <div class="todo-text">
+            <div class="todo-title">Call your mom</div>
+            <div class="todo-meta">Saturday, April 19</div>
+          </div>
+          <input class="todo-check" type="checkbox" aria-label="Označit Call your mom jako hotové">
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">Footer</div>
+  </footer>
+</body>
+</html>

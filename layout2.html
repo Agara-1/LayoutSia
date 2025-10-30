@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Druhé okno – Sidebar vlevo, Main vpravo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <a class="logo" href="#">LOGO</a>
+      <nav class="nav" aria-label="Hlavní navigace">
+        <ul>
+        <li><a href="hlavni.html">Domů</a></li>
+          <li><a href="layout3.html">Články</a></li>
+          <li><a href="layout2.html"aria-current="page">Kontakt</a></li>
+          <li><a href="layout4.html">Kalendar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  
+  <main class="container l2-content l2-wide">
+    <aside class="aside-bg box" aria-label="Sidebar">
+      <h2 style="margin:16px;">Sidebar</h2>
+      <p style="margin:16px;">Místo pro widgety, odkazy, reklamu…</p>
+    </aside>
+
+    <section class="main-bg box" aria-labelledby="hlavni-nadpis">
+      <h1 id="hlavni-nadpis" style="margin:16px;">Kontakty</h1>
+      <p style="margin:16px;">telefon: +420 555 695 325 <br>
+        email: jdgh@jsgdiu.com <br>
+        
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">Footer</div>
+  </footer>
+</body>
+</html>
